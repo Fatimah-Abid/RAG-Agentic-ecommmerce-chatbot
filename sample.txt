@@ -1,0 +1,20 @@
+Retrieval-Augmented Generation (RAG)
+
+Retrieval-Augmented Generation combines information retrieval
+with a language model to generate answers grounded in external
+documents.
+
+A typical RAG pipeline contains five stages:
+document loading, text chunking, embedding generation,
+vector storage and retrieval, and answer generation.
+
+Embeddings represent text as numerical vectors. A vector
+database stores these vectors and enables similarity search.
+
+A retriever selects relevant document chunks for a user query.
+The language model uses the retrieved context to generate
+an answer.
+
+RAG can help reduce unsupported answers by providing relevant
+source material, but it does not guarantee that every answer
+will be correct.
